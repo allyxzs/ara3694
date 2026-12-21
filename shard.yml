@@ -1,0 +1,10 @@
+name: ara3694
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Cartography & Map Making Field Practice Coach — plans a gentle field-practice routine for map sheets: sessions, waypoints, review time and a 4-week goal (ARA 3694, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3694:
+    main: src/main.cr
